@@ -65,7 +65,7 @@ TCMS收到该请求后，将保存该用户的dspuid，并将该请求再次重�
 <tr><td>token</td><td>是</td><td>DSP对应的token值，用来进行权限验证</td></tr>
 </table>
 #### API返回信息
-请参考[API返回码说明](https://github.com/xudong0612/Tencent-AdExchange/wiki/API%E8%BF%94%E5%9B%9E%E7%A0%81%E8%AF%B4%E6%98%8E)。  
+请参考[API返回码说明](https://github.com/xudongzhao-tencent/Tencent-AdExchange/wiki/API%E8%BF%94%E5%9B%9E%E7%A0%81%E8%AF%B4%E6%98%8E)。  
 #### API的参数编码
 参数的编码请使用UTF-8。  
 #### API的协议说明
