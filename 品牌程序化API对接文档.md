@@ -333,7 +333,7 @@ et_msg.records中字段说明如下：
 ### 2.Real Time Request
 实时请求API参考通用的OpenRTB规范，http://code.google.com/p/openrtb/  。请求头中设Content-Type为application/x-protobuf 。  
 Real Time Request结构如下图所示：  
-![](http://doc.star7th.com/Public/Uploads/2016-03-16/56e8fa860a120.png)
+![](http://doc.star7th.com/Public/Uploads/2016-03-16/56e8fa860a120.png)  
 其中关键字段有：  
 1. Request.id 是用于标识请求的ID，Request.Impression.id 是标识请求中一次曝光机会的ID，因为一个请求中可能有多个广告位，需要注意区分。  
 2. Requst.tagid 是字符串类型的广告位ID，用于标识资源名称。  
@@ -341,7 +341,7 @@ Real Time Request结构如下图所示：
 4. Request.Impression.dealid 标识在品牌购买的系统IMPRO中购买的资源ID。  
 ### 3.Real Time Response
 Real Time Response结构如下图(Bid Response)所示：  
-![](http://doc.star7th.com/Public/Uploads/2016-03-16/56e919508db02.png)
+![](http://doc.star7th.com/Public/Uploads/2016-03-16/56e919508db02.png) 
 说明：  
 1. 收到请求后需要进行Http回复，其中返回状态码为HTTP 200 OK，Response.id需要填充为Request.id，以便对应防止错位（必填）。  
 2. 如果对请求不参与投放，则回复Response.seatbid为空，HTTP状态码为200 OK。  
