@@ -1,5 +1,8 @@
 本文档为外部DSP对接腾讯ADX在线wiki。  
 
+### 腾讯ADX介绍
+腾讯ADX是由腾讯网络媒体事业群（OMG）推出的广告实时交易平台，而非广点通ADX，接入的流量包括腾讯网（PC）、腾讯视频（PC）、腾讯新闻客户端（移动端）、腾讯视频APP（移动端）等。  
+
 ### 品牌程序化
 如需对接品牌程序化，请阅读[对接流程](https://github.com/xudongzhao-tencent/Tencent-AdExchange/wiki/%E5%93%81%E7%89%8C%E7%A8%8B%E5%BA%8F%E5%8C%96%E6%8E%A5%E5%85%A5%E6%B5%81%E7%A8%8B%E6%8C%87%E5%BC%95)
   [接口文档](https://github.com/xudongzhao-tencent/Tencent-AdExchange/wiki/%E5%93%81%E7%89%8C%E7%A8%8B%E5%BA%8F%E5%8C%96API%E5%AF%B9%E6%8E%A5%E6%96%87%E6%A1%A3)
