@@ -1,4 +1,4 @@
-本文档为腾讯ADX对接外部DSP在线wiki。  
+本文档为外部DSP对接腾讯ADX在线wiki。  
 
 ### 品牌程序化
 如需对接品牌程序化，请阅读[对接流程](https://github.com/xudongzhao-tencent/Tencent-AdExchange/wiki/%E5%93%81%E7%89%8C%E7%A8%8B%E5%BA%8F%E5%8C%96%E6%8E%A5%E5%85%A5%E6%B5%81%E7%A8%8B%E6%8C%87%E5%BC%95)
