@@ -365,6 +365,7 @@ JSON中具体的参数信息：
 	`}],`  
 `"targeting_url”: "http://www.qq.com" , `  
 `"monitor_url”: [],`  
+`"display_id”: 10000,`  
 `},`  
 `{`  
 `"dsp_order_id”: "4ac1d086d92880ddfe0bdf9f9483b60b”, `  
