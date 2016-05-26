@@ -342,6 +342,26 @@ ret_msg中出现的错误码的详细定义：
         <td>648</td>
         <td>Flv素材播放时长错误</td>
     </tr>
+    <tr>
+        <td>649</td>
+        <td>ott素材仅目前仅支持flv格式</td>
+    </tr>
+    <tr>
+        <td>650</td>
+        <td>ott素材尺寸比例错误（要求16:9 && >=1920x1080）</td>
+    </tr>
+    <tr>
+        <td>651</td>
+        <td>ott订单目前只支持上传一个素材文件</td>
+    </tr>
+    <tr>
+        <td>652</td>
+        <td>无效display_id</td>
+    </tr>
+    <tr>
+        <td>653</td>
+        <td>display_id和素材格式尺寸不匹配</td>
+    </tr>
 </table>
 * 800 - 899 报表数据相关API业务逻辑错误  
 <table>
