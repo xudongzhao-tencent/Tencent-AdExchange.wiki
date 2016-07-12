@@ -216,7 +216,23 @@ et_msg.records中字段说明如下：
 	`}],`  
 `"targeting_url”: "http://www.qq.com" , `  
 `"monitor_url”: ["http://www.qq.com/ monitor "],`  
+"click_monitor_url”: []  
 `}]`  
+
+请求信息order_info的示例（ott订单素材）：  
+增加了ott_type参数，其他定义同原先order_info  
+[{  
+    "client_name":"腾讯视频",  
+    "dsp_order_id":"TX2016031001",  
+    "ott_type":1,  
+    "file_info":[{  
+        "file_url":"http://test.sucaifile.adx.addev.com/sample.flv"  
+    }],  
+    "monitor_url":[],  
+    "targeting_url":"http://qq.com",  
+    ......  
+}]  
+  
 返回信息说明：  
 <table>
 <tr><td>字段名称</td><td>类型</td><td>描述</td></tr>
