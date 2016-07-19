@@ -37,7 +37,7 @@ error_code详细定义：
         <td>DSP ID，Token或者IP验证失败</td>
     </tr>
     <tr>
-        <td>101</td>
+        <td>102</td>
         <td>业务处理的过程中发生错误，可能是参数错误，或者是传入的信息不合法之类的，请具体参考每个API的ret_msg说明</td>
     </tr>
 </table>
