@@ -207,7 +207,7 @@ et_msg.records中字段说明如下：
 	`}],`  
 `"targeting_url”: "http://www.qq.com" , `  
 `"monitor_url”: [],`  
-`"monitor_position”: [], ` //如果monitor_url是3个监测地址，这里也需要入3个，和 monitor_url参数个数保持一致。 
+`"monitor_position”: [], ` //和monitor_url参数个数保持一致。如果monitor_url是3个监测地址，这里也需要入3个
 `},`  
 `{`  
 `"dsp_order_id”: "1234567”, `  
