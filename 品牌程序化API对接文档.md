@@ -207,9 +207,10 @@ et_msg.records中字段说明如下：
 	`}],`  
 `"targeting_url”: "http://www.qq.com" , `  
 `"monitor_url”: [],`  
+`"monitor_position”: [], ` //如果monitor_url是3个监测地址，这里也需要入3个，和 monitor_url参数个数保持一致。 
 `},`  
 `{`  
-`"dsp_order_id”: "4ac1d086d92880ddfe0bdf9f9483b60b”, `  
+`"dsp_order_id”: "1234567”, `  
 `"client_name”: "广告主的中文名称，先调用接口获取" ,`  
 	`"file_info":[{`  
 		`"file_url": "http:\/\/adwinfile.qq.com\/444.flv"`  
