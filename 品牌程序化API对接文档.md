@@ -374,7 +374,7 @@ DSP在上传广告素材时，可以设置广告的曝光监测和点击URL，�
 <table>
 <tr><td>参数</td><td>宏</td><td>描述</td></tr>
 <tr><td>impid</td><td>${AUCTION_IMP_ID}</td><td>Impression ID from tencent adx</td></tr>
-<tr><td>ext</td><td>${EXT}</td><td>扩展数据，不超过512字节, **需要base64** encode (不进行base64编码宏替换有替换失败的风险)；ext的值将替换掉曝光监测和点击中的宏${EXT} </td></tr>
+<tr><td>ext</td><td>${EXT}</td><td>扩展数据，不超过512字节, **需要base64 encode** (不进行base64编码宏替换有替换失败的风险)；ext的值将替换掉曝光监测和点击中的宏${EXT} </td></tr>
 <tr><td>ext2</td><td>${EXT2}</td><td>扩展数据，不超过512字节, **需要base64** encode；ext2的值将替换掉曝光监测中的宏${EXT2}</td></tr>
 </table>
 说明：  
