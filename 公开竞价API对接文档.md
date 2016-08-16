@@ -526,14 +526,14 @@ DSP可以通过上传广告信息接口设置广告的曝光监测和点击跳�
 <table>
 <tr><td>参数</td><td>宏</td><td>描述</td></tr>
 <tr><td>impid</td><td>${AUCTION_IMP_ID}</td><td>Impression ID from tencent adx</td></tr>
-<tr><td>ext</td><td>${EXT}</td><td>扩展数据，不超过512字节, 需要base64 encode；同时adx保留监控ext字段信息的权利</td></tr>
+<tr><td>ext</td><td>${EXT}</td><td>扩展数据，不超过512字节, **需要base64 encode**(不进行base64编码宏替换有替换失败的风险)；同时adx保留监控ext字段信息的权利</td></tr>
 </table>
 曝光检测（monitor url）支持的宏定义：  
 <table>
 <tr><td>参数</td><td>宏</td><td>描述</td></tr>
 <tr><td>impid</td><td>${AUCTION_IMP_ID}</td><td>Impression ID from tencent adx</td></tr>
-<tr><td>ext</td><td>${EXT}</td><td>扩展数据，不超过512字节, 需要base64 encode；同时adx保留监控ext字段信息的权利</td></tr>
-<tr><td>ext2</td><td>${EXT2}</td><td>扩展数据，不超过512字节, 需要base64 encode；同时adx保留监控ext2字段信息的权利</td></tr>
+<tr><td>ext</td><td>${EXT}</td><td>扩展数据，不超过512字节, **需要base64 encode**；同时adx保留监控ext字段信息的权利</td></tr>
+<tr><td>ext2</td><td>${EXT2}</td><td>扩展数据，不超过512字节, **需要base64 encode**；同时adx保留监控ext2字段信息的权利</td></tr>
 <tr><td>price</td><td>${AUCTION_ENCRYPT_PRICE}</td><td>Encrypted Settlement price加密后的成交价格</td></tr>
 <tr><td>key_ver</td><td>${AUCTION_ENCRYPT_VER}</td><td>Version of Key,加密密钥的版本(前端页面使用，非rtb)</td></tr>
 </table>
