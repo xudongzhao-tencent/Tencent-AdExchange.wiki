@@ -54,6 +54,7 @@ TCMS收到该请求后，将保存该用户的dspuid，并将该请求再次重�
 (2) IDFA、OpenUDID 不加密；IMEI、MAC、AndroidID 用一次加密； 加密规则是md5( key ).toUpper  
 以上是总体情况供参考，具体能提供的字段可能因不同App会有所不同，以实际情况为准。  
 ## 三、API同步
+API请求格式注意： Content-Type:application/x-www-form-urlencoded 对参数请进行URL Encode
 ### 1. 账号注册
 在DSP和ADX双方运营人员初步沟通会议之后，由ADX运营人员以邮件或QQ的方式提供DSP账号和相应的Token信息。（暂不提供线上提交注册信息功能）  
 ### 2. 信息同步环节的API参数说明
