@@ -369,7 +369,9 @@ Real Time Response结构如下图(Bid Response)所示：
 ### 4.PB格式字段说明
 PB文件请参考[PB文件Sample](http://share.weiyun.com/4874cbbcc6e3569a92fd201ea18b3211)  
 ### 5.请求与回复例子
-针对某普通banner广告位和视频类型广告位发送请求和进行回复的举例请参考[Request/Response示例](http://share.weiyun.com/432b72abc739cce288da4168ecc549a7)  
+针对某普通banner广告位和视频类型广告位发送请求和进行回复的举例请参考如下：
+[Request/Response PB格式示例](http://share.weiyun.com/f930e9275bb5e5fc29be19ff49d37b8b)  
+[Request/Response JSON格式示例](http://share.weiyun.com/432b72abc739cce288da4168ecc549a7)  
 ### 6.曝光点击监测及计费说明
 DSP在上传广告素材时，可以设置广告的曝光监测和点击URL，并支持宏定义（可以传递实时竞标相关参数, 以方便曝光检测和点击跳转进行跟踪映射）  
 点击跳转和曝光监测（targetting url）支持的宏定义：  
