@@ -509,11 +509,11 @@ Real Time Response结构如下图(Bid Response)所示：
 3. 如果需要参与投放，则可以对一个请求中的一个或多个Impression（广告位）进行回复，注意多个广告位对应填充在Resonpse.seatbid[0]的多个Bid中（默认使用seatbid[0]，目前不支持多个seatbid）。  
 4. 回复要播放的广告信息在Bid结构中。其中Response.seatbid[0].bid中的impid填充为对应Request.Impression的id，用于标识对应Impression， 其他情况会当做出错处理。首先投放的广告信息必须通过API上传并通过审核，API上传时填充的dsp_order_id为标识广告创意信息的ID，投放时选择对应的广告创意ID dsp_order_id填在Bid中的adid字段即可。  
 ### 4.PB格式字段说明
+PB文件请参考[PB文件Sample](http://share.weiyun.com/4874cbbcc6e3569a92fd201ea18b3211)  
+### 5.请求与回复例子
 针对某普通banner广告位和视频类型广告位发送请求和进行回复的举例请参考如下：
 [Request/Response PB格式示例](http://share.weiyun.com/f930e9275bb5e5fc29be19ff49d37b8b)  
 [Request/Response JSON格式示例](http://share.weiyun.com/432b72abc739cce288da4168ecc549a7)  
-### 5.请求与回复例子
-针对某普通banner广告位发送请求和进行回复的举例请参考[Request/Response示例](http://share.weiyun.com/903bfb022afbc7caef28c76a1f150792)  
 ### 6.DSP参与竞价前的逻辑判断
 实时竞价服务在收到DSP回复后会进行实时校验，为减少不必要的无效参与竞价建议DSP参与竞价前进行以下逻辑预处理：
 1. 通过API接口确认想要参与竞价的素材是否审核通过；  
