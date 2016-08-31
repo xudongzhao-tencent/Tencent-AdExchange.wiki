@@ -195,11 +195,11 @@ et_msg.records中字段说明如下：
 请求信息order_info的示例：  
 `[{`  
 `"dsp_order_id”: "OL171766”, `  
-`"client_name”: "广告主的中文名称，先调用接口获取" ,`  
-	`"file_info":[{`  
-		`"file_url": "http:\/\/adwinfile.qq.com\/443_640_330.jpg"`  
+`"client_name”: "广告主的中文名称，先调用接口获取（注意：沙箱联调用默认的广平测试帐号的客户名称，不需要用自己的客户，在客户管理中可以看到）" ,`  
+	`"file_info":[{`  //素材列表，每个素材顺序按照上面不同类型广告位要求排列
+		`"file_url": "http:\/\/adwinfile.qq.com\/443_640_330.jpg（非文字类素材一律用file_url）"`  
 	`},{`  
-		`"file_text": "广告文字"`  
+		`"file_text": "广告文字（文字类型的素材一律用file_text）"`  
 	`},{`  
 		`"file_text": "分享标题"`  
 	`},{`  
