@@ -231,7 +231,7 @@ et_msg.records中字段说明如下：
     "file_info":[{  
         "file_url":"http://test.sucaifile.adx.addev.com/sample.flv"  
     }],  
-    "monitor_url":[],  
+    "monitor_url":[],  暂不支持
     "targeting_url":"http://qq.com",  
     ......  
 }]  
