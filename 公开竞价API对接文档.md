@@ -7,9 +7,7 @@ DSP首先需要在ADX平台进行账号注册，然后进行广告位、广告�
 广告位、广告信息的同步是指DSP从ADX同步媒体广告位信息，并将广告主及广告信息上传至ADX。相关信息通过审核后，才可以参与后续的实时竞标。审核过程包括对广告主资质，素材URL，点击跳转URL，曝光检测URL等信息的审核。  
 Cookie Mapping是指ADX和DSP双方的用户ID映射。对于同一用户，在访问不同网站时会各自产生用来标识其身份的ID，存储在各自网站域下的Cookie中。因此将同一用户在不同网站域下的ID进行映射后，DSP才可以从ADX海量用户数据中识别出目标人群，并参与后续的实时竞标。  
 2. 实时竞价
-实时竞价 (RTB) 是指用户在访问媒体产生广告曝光机会时，众多家广告主（通常由DSP代理）根据曝光的上下文以及用户属性实时地评估曝光价值并给出报价，经过广告交易所拍卖后最终获胜的广告主赢得此次曝光机会。  
-下图描述了一个曝光从发生到实时竞标，直到最后获胜广告展示的全过程：  
-![](http://doc.star7th.com/Public/Uploads/2016-03-20/56ee7c1ac594f.png)  
+实时竞价 (RTB) 是指用户在访问媒体产生广告曝光机会时，众多家广告主（通常由DSP代理）根据曝光的上下文以及用户属性实时地评估曝光价值并给出报价，经过广告交易所拍卖后最终获胜的广告主赢得此次曝光机会。   
 1). 用户（user）向媒体网站（publisher）发起访问请求  
 2). 产生曝光机会时，媒体将用户重定向到ADX  
 3). ADX向众多家DSP并行发起曝光竞标请求  
@@ -27,8 +25,7 @@ Cookie Mapping是指将腾讯id和客户方的用户ID进行映射的过程。�
 为了方便以后可能的多种合作方式，腾讯和客户方双方都存有该映射，目前Cookie Mapping的发起方为客户方。  
 * tuid的生命周期  
 tuid是根据腾讯用户id，客户方用户id等诸多因素重新哈希生成的ADX用户id，用来和客户方用户id进行mapping。目前其有效期目前为半年，客户方需要周期性发起Cookie Mapping。  
-* Cookie Mapping流程  
-![](http://doc.star7th.com/Public/Uploads/2016-03-15/56e7c5ab4ffaf.png)  
+* Cookie Mapping流程   
 1) 用户到达客户方网络时，通过内嵌网站上的pixel，访问客户方的Cookie Mapping服务器。  
 2) 客户方判断该用户是否与ADX在一定时间内做过Cookie Mapping。如果没有，客户方的Cookie Mapping服务器则将该请求重定向到TCMS，并在重定向的请求参数中加上dspid（客户id）、dspuid(客户方用户id)和gettuid，客户方也可以加上自己自定义的扩展参数ext，即请求被重定向为http://cm.l.qq.com/?dspid=23&dspuid=xxx&gettuid=1&ext=xxx  
 TCMS收到该请求后，将保存该用户的dspuid，并将该请求再次重定向到DSP的Cookie Mapping服务器，同时在请求参数中加入该用户的tuid，如果在请求中DSP带上了ext扩展参数，也会被加入到参数中，同时参数中会添加上版本号ver信息，即请求被重定向为： http://cmapping.dspxx.com/?tuid=yyyy&ver=1&ext=xxx,   
@@ -52,9 +49,8 @@ TCMS收到该请求后，将保存该用户的dspuid，并将该请求再次重�
 条件3：用户的dspUid 是否周期性变化，如果是，要求周期大于2周  
 ### 2. 移动端资源
 对于移动端资源不需要CookieMapping，腾讯可提供基于以下数据的用户识别：iOS能提供IDFA、openudid、mac地址等信息；安卓能提供imei、androidid、mac地址等信息；  
-相应信息提供如下两种加密方式：  
-(1) 是根据对应MD5值加第三方公司名称再MD5处理后给出，例如imei具体处理办法为MD5(MD5(imei)转大写 + 第三方名称)转大写  
-(2) IDFA、OpenUDID 不加密；IMEI、MAC、AndroidID 用一次加密； 加密规则是md5( key ).toUpper  
+相应信息加密方式如下：   
+(1) IDFA、OpenUDID 不加密；IMEI、MAC、AndroidID 用一次加密； 加密规则是md5( key ).toUpper  
 以上是总体情况供参考，具体能提供的字段可能因不同App会有所不同，以实际情况为准。  
 ## 三、API同步
 **API请求格式注意：**
