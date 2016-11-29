@@ -6,8 +6,7 @@
 3. 实时请求处理（广告投放阶段）  
 技术开发人员需要理解这三个过程的接口使用方法，才能顺利完成接入。本文档后续将主要介绍这三个阶段的接口规范。  
 
-品牌程序化购买Non-RTB方式实现的总体流程  
-![](http://doc.star7th.com/Public/Uploads/2016-02-18/56c5b0681c4cd.png)  
+品牌程序化购买Non-RTB方式实现的总体流程   
 第一步，需要将待播放素材信息通过API上传，并检查审核通过。  
 第二步，在现有品牌投放系统IMPRO中对目标资源进行预订和投放默认订单。  
 第三步，用户曝光请求发送到腾讯Ad server。  
@@ -49,9 +48,8 @@ TCMS收到该请求后，将保存该用户的dspuid，并将该请求再次重�
 条件3：用户的dspUid 是否周期性变化，如果是，要求周期大于2周  
 ### 2. 移动端资源
 对于移动端资源不需要CookieMapping，腾讯可提供基于以下数据的用户识别：iOS能提供IDFA、openudid、mac地址等信息；安卓能提供imei、androidid、mac地址等信息；  
-相应信息提供如下两种加密方式：  
-(1) 是根据对应MD5值加第三方公司名称再MD5处理后给出，例如imei具体处理办法为MD5(MD5(imei)转大写 + 第三方名称)转大写  
-(2) IDFA、OpenUDID 不加密；IMEI、MAC、AndroidID 用一次加密； 加密规则是md5( key ).toUpper  
+相应信息加密方式如下：    
+(1) IDFA、OpenUDID 不加密；IMEI、MAC、AndroidID 用一次加密； 加密规则是md5( key ).toUpper  
 以上是总体情况供参考，具体能提供的字段可能因不同App会有所不同，以实际情况为准。  
 ## 三、API同步
 API请求格式注意： Content-Type:application/x-www-form-urlencoded 对参数请进行URL Encode
