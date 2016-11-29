@@ -23,8 +23,7 @@ Cookie Mapping是指将腾讯id和客户方的用户ID进行映射的过程。�
 为了方便以后可能的多种合作方式，腾讯和客户方双方都存有该映射，目前Cookie Mapping的发起方为客户方。  
 * tuid的生命周期  
 tuid是根据腾讯用户id，客户方用户id等诸多因素重新哈希生成的ADX用户id，用来和客户方用户id进行mapping。目前其有效期目前为半年，客户方需要周期性发起Cookie Mapping。  
-* Cookie Mapping流程  
-![](http://doc.star7th.com/Public/Uploads/2016-03-15/56e7c5ab4ffaf.png)  
+* Cookie Mapping流程   
 1) 用户到达客户方网络时，通过内嵌网站上的pixel，访问客户方的Cookie Mapping服务器。  
 2) 客户方判断该用户是否与ADX在一定时间内做过Cookie Mapping。如果没有，客户方的Cookie Mapping服务器则将该请求重定向到TCMS，并在重定向的请求参数中加上dspid（客户id）、dspuid(客户方用户id)和gettuid，客户方也可以加上自己自定义的扩展参数ext，即请求被重定向为http://cm.l.qq.com/?dspid=23&dspuid=xxx&gettuid=1&ext=xxx  
 TCMS收到该请求后，将保存该用户的dspuid，并将该请求再次重定向到DSP的Cookie Mapping服务器，同时在请求参数中加入该用户的tuid，如果在请求中DSP带上了ext扩展参数，也会被加入到参数中，同时参数中会添加上版本号ver信息，即请求被重定向为： http://cmapping.dspxx.com/?tuid=yyyy&ver=1&ext=xxx,   
