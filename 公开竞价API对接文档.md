@@ -488,9 +488,7 @@ JSON中具体的参数信息：
 目前腾讯广告流量分布在天津（联通）、上海（电信）、深圳（电信）三个IDC，Ad Server与AdExchange服务器都采取就近接入的方式，要求DSP就近部署，进行网络测试Ping值最好在40ms以内，流量的处理能力在10000 QPS以上，超时率控制在10%以内。  
 实时请求协议要求采用HTTP POST，开启keep-alive，要求支持pipeline（即支持同一连接在上一消息未收到回复的情况下可以再发送下一条消息）， 消息格式为ProtoBuf，timeout设为100ms。  
 ### 2.Real Time Request
-实时请求API参考通用的OpenRTB规范，http://code.google.com/p/openrtb/  。请求头中设Content-Type为application/x-protobuf 。  
-Real Time Request结构如下图所示：  
-![](http://doc.star7th.com/Public/Uploads/2016-03-16/56e8fa860a120.png)  
+实时请求API参考通用的OpenRTB规范，http://code.google.com/p/openrtb/  。请求头中设Content-Type为application/x-protobuf 。   
 其中关键字段有：  
 1. Request.id 是用于标识请求的ID，Request.Impression.id 是标识请求中一次曝光机会的ID，因为一个请求中可能有多个广告位，需要注意区分。  
 2. Requst.tagid 是字符串类型的广告位ID，用于标识资源名称。  
