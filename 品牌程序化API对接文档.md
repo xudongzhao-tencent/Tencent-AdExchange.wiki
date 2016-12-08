@@ -348,16 +348,12 @@ et_msg.records中字段说明如下：
 实时请求协议要求采用HTTP POST，开启keep-alive，要求支持pipeline（即支持同一连接在上一消息未收到回复的情况下可以再发送下一条消息）， 消息格式为ProtoBuf，timeout设为100ms。  
 ### 2.Real Time Request
 实时请求API参考通用的OpenRTB规范，http://code.google.com/p/openrtb/  。请求头中设Content-Type为application/x-protobuf 。  
-Real Time Request结构如下图所示：  
-![](http://doc.star7th.com/Public/Uploads/2016-03-16/56e8fa860a120.png)  
 其中关键字段有：  
 1. Request.id 是用于标识请求的ID，Request.Impression.id 是标识请求中一次曝光机会的ID，因为一个请求中可能有多个广告位，需要注意区分。  
 2. Requst.tagid 是字符串类型的广告位ID，用于标识资源名称。  
 3. Request中可以有Banner、Video、MaterialFormat 三个对象中的一个，分别描述Banner、视频（播放器内的前贴、暂停、后贴等）和多素材广告。其中MaterialFormat对应的多素材广告可以是图文或者多个图片一起展现的广告形式。  
 4. Request.Impression.dealid 标识在品牌购买的系统IMPRO中购买的资源ID。  
-### 3.Real Time Response
-Real Time Response结构如下图(Bid Response)所示：  
-![](http://doc.star7th.com/Public/Uploads/2016-03-16/56e919508db02.png)  
+### 3.Real Time Response  
 说明：  
 1. 收到请求后需要进行Http回复，其中返回状态码为HTTP 200 OK，Response.id需要填充为Request.id，以便对应防止错位（必填）。  
 2. 如果对请求不参与投放，则回复Response.seatbid为空，HTTP状态码为200 OK。  
